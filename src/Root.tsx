@@ -1,6 +1,8 @@
 import { Composition, staticFile } from "remotion";
 import { Scene, myCompSchema } from "./Scene";
 import { getMediaMetadata } from "./helpers/get-media-metadata";
+import { WhaleScene } from "./WhaleScene";
+import { BeachWalkScene } from "./BeachWalkScene";
 
 // Welcome to the Remotion Three Starter Kit!
 // Two compositions have been created, showing how to use
@@ -51,6 +53,22 @@ export const RemotionRoot: React.FC = () => {
             },
           };
         }}
+      />
+      <Composition
+        id="WhaleJump"
+        component={WhaleScene}
+        fps={30}
+        durationInFrames={300}
+        width={1280}
+        height={720}
+      />
+      <Composition
+        id="BeachWalk"
+        component={BeachWalkScene}
+        fps={30}
+        durationInFrames={270}
+        width={1280}
+        height={720}
       />
     </>
   );
